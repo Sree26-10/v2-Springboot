@@ -1,0 +1,32 @@
+server:
+  port: 8071
+
+spring:
+  application:
+    name: "configserver"
+  profiles:
+    #active: git
+    active: native
+  cloud:
+    config:
+      server:
+        native:
+          search-locations: "file:/home/codestak/Documents/Idea/Microservices/config"
+       # git:
+        #  uri: "https://github.com/eazybytes/eazybytes-config.git"
+         # default-label: main #used for different branches
+          #timeout: 5 #should wait for 5 secs
+          #clone-on-start: true
+          #force-pull: true
+
+         # native:
+          #search-locations: "classpath:/config"
+  rabbitmq:
+    host: "localhost"
+    port: 5672
+    username: "guest"
+    password: "guest"
+        
+          
+encrypt:
+  key: "JZjllreAn9IRiwW7iTSiB24QYEqiQabu14GqEakw42Y="
